@@ -1,0 +1,25 @@
+{
+  "name": "魔女と野獣 期待値算出アプリ",
+  "short_name": "魔女と野獣",
+  "description": "魔女と野獣 魔女と野獣 期待値算出アプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#13221c",
+  "theme_color": "#13221c",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
